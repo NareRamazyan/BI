@@ -1,0 +1,23 @@
+/* Slick Carousel Custom Styles */
+.slick-dots {
+  bottom: -40px;
+}
+
+.slick-dots li button:before {
+  color: #6b7280;
+  font-size: 10px;
+  opacity: 0.5;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #2D3E50;
+  opacity: 1;
+}
+
+.slick-dots li button:hover:before {
+  opacity: 0.75;
+}
+
+.slick-slide > div {
+  padding: 0 4px;
+}
